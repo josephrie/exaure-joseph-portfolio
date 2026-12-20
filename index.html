@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Student portfolio</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap toolbar"><a href="#home" id="brand" class="brand" aria-label="Home">Portfolio</a><div class="controls"><button id="menu" aria-controls="navigation" aria-expanded="false">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav><button id="theme" type="button" aria-pressed="false">Dark mode</button></div></div></header>
+<main id="main" class="wrap"><p id="status" role="status">Loading portfolio…</p><noscript><p>Enable JavaScript to view the portfolio.</p></noscript><div id="portfolio" hidden>
+<section id="home" aria-label="Introduction"></section><section id="about" aria-labelledby="about-title"><h2 id="about-title">About me</h2><div id="about-content"></div></section>
+<section id="skills" aria-labelledby="skills-title"><h2 id="skills-title">Skills</h2><div class="grid" id="skill-list"></div></section>
+<section id="projects" aria-labelledby="projects-title"><h2 id="projects-title">Projects</h2><label for="project-filter">Filter by technology</label> <select id="project-filter"><option value="">All technologies</option></select><p id="project-count" role="status"></p><div class="grid" id="project-list"></div></section>
+<section id="education" aria-labelledby="education-title"><h2 id="education-title">Education</h2><div id="education-list"></div></section>
+<section id="contact" aria-labelledby="contact-title"><h2 id="contact-title">Contact</h2><div id="contact-content"></div></section></div></main>
+<footer class="wrap footer"><small id="copyright"></small><button id="back-top" type="button">Back to top ↑</button></footer></body></html>
