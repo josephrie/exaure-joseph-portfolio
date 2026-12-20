@@ -1,0 +1,104 @@
+{
+  "personalInfo": {
+    "name": "Joseph Rei A. Exaure",
+    "shortName": "Joseph Exaure",
+    "role": "Information Technology Student",
+    "tagline": "I build class projects in web development, databases, and computer vision.",
+    "image": "images/profile.jpg",
+    "alt": "Portrait of Joseph Rei A. Exaure",
+    "cta": {
+      "label": "View projects",
+      "href": "#projects"
+    },
+    "about": [
+      "I’m a BSIT student at Caraga State University in Butuan City. My coursework includes web systems, relational databases, and computer vision.",
+      "I enjoy building small tools and learning how data moves from the interface to the backend. My goal is to build applications that are easy to use and explain."
+    ],
+    "email": "josephexaur@gmail.com"
+  },
+  "skills": [
+    {
+      "category": "Web development",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Programming",
+      "items": [
+        "C",
+        "Java",
+        "Python"
+      ]
+    },
+    {
+      "category": "Data and tools",
+      "items": [
+        "SQL",
+        "PostgreSQL",
+        "Git"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Pill Detection and Counting",
+      "description": "A CSC 126 group prototype that detects pills in photos and counts the predicted boxes. I documented the dataset and how it was prepared for training.",
+      "image": "images/project1.jpg",
+      "alt": "Three pills marked with green bounding boxes",
+      "technologies": [
+        "Python",
+        "YOLOv8n",
+        "Google Colab"
+      ],
+      "link": "https://colab.research.google.com/drive/1oBh0bFwVhfSIQ49K9Tr3S6uee3Kseccm?usp=sharing",
+      "linkLabel": "View group notebook"
+    },
+    {
+      "title": "Cahier Book Search",
+      "description": "A Web Systems group project that lets users search for books using the Open Library API. The project included a live search demonstration and API testing.",
+      "image": "images/project2.jpg",
+      "alt": "Cover of the Cahier class project documentation",
+      "technologies": [
+        "JavaScript",
+        "Node.js",
+        "Open Library API"
+      ],
+      "link": "https://openlibrary.org/",
+      "linkLabel": "View the data source"
+    },
+    {
+      "title": "Sakay Ride-Hailing Prototype",
+      "description": "A class database project for a ride-hailing workflow with passenger, driver, and admin roles. My coursework covered database design and how ride requests move through the system.",
+      "image": "images/project3.jpg",
+      "alt": "Diagram of the passenger, ride request, and driver workflow",
+      "technologies": [
+        "JavaScript",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "link": "https://github.com/TFymwo/sakay-ite18",
+      "linkLabel": "View group repository"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "dates": "2026 · Third year",
+      "description": "Coursework includes web systems, database design, software development, and visual computing."
+    }
+  ],
+  "socialLinks": [
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/joseph.exaure7"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/josephrie"
+    }
+  ]
+}
